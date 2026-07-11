@@ -1,0 +1,23 @@
+{
+  "name": "365 Dias com Deus",
+  "short_name": "365 com Deus",
+  "description": "Um versículo bíblico para cada dia do ano.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f0e4",
+  "theme_color": "#6d4c2f",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
